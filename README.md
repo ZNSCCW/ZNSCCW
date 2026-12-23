@@ -9,10 +9,10 @@ Backend & AI systems developer focused on **Java / Spring Cloud distributed arch
 ---
 
 #### Open Source Contributions
-- **[apache/hertzbeat](https://github.com/apache/hertzbeat)** *(Contributor)* — Collector & Manager bugfixes:
-  - [#4706](https://github.com/apache/hertzbeat/pull/4706): Exclude RocketMQ system consumer groups before initializing `CountDownLatch` to eliminate 10s stalls *(Merged)*
-  - [#4708](https://github.com/apache/hertzbeat/pull/4708): Fix escaped/unterminated quotes and `sql_mode` edge cases in R2DBC MySQL `SqlGuard` *(Merged)*
-  - [#4825](https://github.com/apache/hertzbeat/pull/4825): Fix hash-ring wrap-around job migration in `ConsistentHash.addVirtualNode` *(Open)*
+- **[apache/hertzbeat](https://github.com/apache/hertzbeat)** *(Contributor)* — Collector & Manager bugfixes *(3 Merged)*:
+  - [#4825](https://github.com/apache/hertzbeat/pull/4825): Fix hash-ring wrap-around job migration in `ConsistentHash.addVirtualNode`
+  - [#4708](https://github.com/apache/hertzbeat/pull/4708): Fix escaped/unterminated quotes and `sql_mode` edge cases in R2DBC MySQL `SqlGuard`
+  - [#4706](https://github.com/apache/hertzbeat/pull/4706): Exclude RocketMQ system consumer groups before initializing `CountDownLatch` to eliminate 10s stalls
 
 ---
 
@@ -45,10 +45,10 @@ Backend & AI systems developer focused on **Java / Spring Cloud distributed arch
 ---
 
 #### 开源贡献
-- **[apache/hertzbeat](https://github.com/apache/hertzbeat)** *（Contributor）* — Collector 与 Manager 模块缺陷修复：
-  - [#4706](https://github.com/apache/hertzbeat/pull/4706)：在初始化 `CountDownLatch` 前过滤 RocketMQ 系统消费组，消除采集固定卡死 10 秒的问题 *（Merged）*
-  - [#4708](https://github.com/apache/hertzbeat/pull/4708)：修复 R2DBC MySQL `SqlGuard` 转义/未闭合引号与 `sql_mode` 边界缺陷并补齐集成测试 *（Merged）*
-  - [#4825](https://github.com/apache/hertzbeat/pull/4825)：修复 `ConsistentHash.addVirtualNode` 一致性哈希环回绕时的任务迁移判定缺陷 *（Open）*
+- **[apache/hertzbeat](https://github.com/apache/hertzbeat)** *（Contributor）* — Collector 与 Manager 模块缺陷修复 *（3 PR 均已合入）*：
+  - [#4825](https://github.com/apache/hertzbeat/pull/4825)：修复 `ConsistentHash.addVirtualNode` 一致性哈希环回绕时的任务迁移判定缺陷
+  - [#4708](https://github.com/apache/hertzbeat/pull/4708)：修复 R2DBC MySQL `SqlGuard` 转义/未闭合引号与 `sql_mode` 边界缺陷并补齐集成测试
+  - [#4706](https://github.com/apache/hertzbeat/pull/4706)：在初始化 `CountDownLatch` 前过滤 RocketMQ 系统消费组，消除采集固定卡死 10 秒的问题
 
 ---
 
